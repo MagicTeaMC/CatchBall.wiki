@@ -1,0 +1,3 @@
+- `catchball.op`: allow the player to use plugin commands.
+- `catchball.use`: allow the player to use catchball.
+- `catchball.command.[CommandName]`: allow player to use /ctb [CommandName].
